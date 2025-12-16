@@ -1,0 +1,24 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: pos-whatsapp-webhook
+
+meta:
+  whatsapp:
+    # Used for webhook verification GET handshake
+    verify-token: ${WA_VERIFY_TOKEN:change-me}
+    # Meta App Secret (for X-Hub-Signature-256 validation)
+    app-secret: ${META_APP_SECRET:change-me}
+
+    # Optional: enable sending messages (POS replies)
+    graph-api-base-url: ${META_GRAPH_BASE_URL:https://graph.facebook.com}
+    graph-api-version: ${META_GRAPH_VERSION:v20.0}
+    access-token: ${WA_ACCESS_TOKEN:}
+    phone-number-id: ${WA_PHONE_NUMBER_ID:}
+
+logging:
+  level:
+    root: INFO
+    com.example.poswhatsapp: INFO

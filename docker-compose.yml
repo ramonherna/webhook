@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    environment:
+      - WA_VERIFY_TOKEN=${WA_VERIFY_TOKEN}
+      - META_APP_SECRET=${META_APP_SECRET}
+      - WA_ACCESS_TOKEN=${WA_ACCESS_TOKEN}
+      - WA_PHONE_NUMBER_ID=${WA_PHONE_NUMBER_ID}
+      - PORT=8080
+    ports:
+      - "8080:8080"

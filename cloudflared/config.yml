@@ -1,0 +1,13 @@
+# Example Cloudflare Tunnel configuration.
+# Place this at: ~/.cloudflared/config.yml
+#
+# Create tunnel: cloudflared tunnel create pos-whatsapp
+# Then set the tunnel UUID in 'tunnel:' and point credentials-file to the generated JSON.
+#
+# tunnel: <TUNNEL-UUID>
+# credentials-file: /home/<user>/.cloudflared/<TUNNEL-UUID>.json
+#
+# ingress:
+#   - hostname: api.yourdomain.com
+#     service: http://localhost:8080
+#   - service: http_status:404
